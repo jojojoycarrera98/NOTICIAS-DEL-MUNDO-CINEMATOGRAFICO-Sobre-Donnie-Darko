@@ -1,0 +1,66 @@
+@charset "utf-8";
+
+/* Contenedor de la sección */
+#noticia1 {
+    width: 90%; /* Ahora ocupa un porcentaje y se adapta a la pantalla */
+    max-width: 1150px; /* Mantiene tu ancho máximo original */
+    min-height: 300px;
+    background-color: #133d5e;
+    padding: 20px;
+    margin: 20px auto; 
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+    flex-wrap: wrap; /* Para que se ajuste en pantallas pequeñas */
+}
+
+/* Artículos de texto e imagen */
+#noticia1 #descripcion, #noticia1 #foto {
+    width: 48%; /* Ocupa aproximadamente la mitad del contenedor */
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    box-sizing: border-box;
+}
+
+/* Fondo específico */
+#noticia1 #descripcion {
+    background-color: #afafaf;
+    padding: 20px;
+}
+
+#foto {
+    background-color: #000000;
+}
+
+/* Títulos */
+#titulosdelindex {
+    color: #000000;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 25px;
+    text-align: center; 
+    margin-bottom: 10px;
+    float: none; 
+}
+
+/* Subtítulos */
+h2 {
+    color: #19537fcb;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 28px;    
+    text-align: center; 
+    margin-bottom: 10px;
+    float: none; 
+}
+
+/* Párrafos */
+p {
+    color: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    text-align: center; 
+    margin: 10px 0;
+    float: none;
+}

@@ -1,0 +1,81 @@
+@charset "utf-8";
+
+body {
+    background-color: #0a0a23; /* Fondo oscuro y profundo */
+    color: #e0e0e0; /* Texto claro para contraste */
+    font-family: 'Times New Roman', Times, serif; /* Elegante y misteriosa */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+#contenido {
+    width: 80%;
+    margin: 50px auto; /* Centrado horizontal con margen superior */
+    text-align: center; /* Centra texto, imágenes y videos dentro */
+}
+
+h1, h2, h3 {
+    font-family: 'Georgia', serif;
+    color: #f0f0f0;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7); /* Efecto misterioso */
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.1rem;
+    text-align: justify; /* Texto justificado para lectura elegante */
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+img, video {
+    display: block;
+    margin: 20px auto; /* Centrado horizontal */
+    max-width: 90%; /* Que no se salga del contenedor */
+    border: 2px solid #222; /* Marco sutil para efecto oscuro */
+    box-shadow: 0 0 20px rgba(0,0,0,0.8); /* Sombra misteriosa */
+    border-radius: 10px; /* Bordes suavizados */
+}
+
+video {
+    outline: none;
+}
+
+
+/* Opcional: efecto de neblina sutil en todo el contenido */
+#contenido::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(10,10,23,0.1); 
+    pointer-events: none;
+}
+
+/* Footer estilo misterioso y ancho completo */
+footer {
+    width: 100%; /* Ocupa todo el ancho */
+    background-color: #0a0a23; /* Mismo fondo que el body */
+    color: #e0e0e0;
+    text-align: center;
+    padding: 20px 0; /* Espacio arriba y abajo */
+    box-shadow: inset 0 5px 10px rgba(0,0,0,0.5); /* Sombra interna para efecto misterioso */
+    position: relative;
+    bottom: 0;
+    font-family: 'Georgia', serif;
+}
+
+footer a {
+    color: #4d779ba3;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #a0c4ff;
+}
